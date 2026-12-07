@@ -124,7 +124,7 @@ Let's Encrypt 是一个免费的 HTTPS 证书颁发机构。目前，网上大�
 
 最近，它[修改](https://ache.one/notes/the-us-lock-of-the-web)了使用条款，增加了一条，明确告诉用户，它会执行美国的制裁。
 
-这就是说，Let's Encrypt 将拒绝向任何受美国制裁的实体（国际、组织、个人）颁发证书。比如，俄罗斯和伊朗将无法使用它的免费证书。
+这就是说，Let's Encrypt 将拒绝向任何受美国制裁的实体（国家、组织、个人）颁发证书。比如，俄罗斯和伊朗将无法使用它的免费证书。
 
 这提示我们，要小心 Let's Encrypt 的使用风险。由于目前没有好的替代，国内也不太可能出现类似的公益组织，所以一旦不能使用它的证书，可能只能购买付费证书。
 
@@ -208,7 +208,7 @@ Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只
 
 ![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112901.webp)
 
-开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）
+开源的在线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）
 
 6、[101Movies](https://github.com/dexterchock/101movies)
 
@@ -232,7 +232,7 @@ Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所
 
 ![](https://cdn.beekka.com/blogimg/asset/202611/bg2026112905.webp)
 
-Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）
+Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实时翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）
 
 10、[裘钟](https://github.com/oodzchen/rime-desktop)（Rime Desktop）
 
@@ -329,7 +329,7 @@ a 和 b 里面，哪一个更好一点呢？
 
 遵守 a 的写法，从下标 1 开始时，下标范围为 1 ≤  i  <  N +1；但是，从 0 开始，可以给出更精确的范围 0 ≤   i  <  N，上限正好等于数组长度。
 
-因此，让序列编号从零开始，元素的序数（下标）等于到它为止的元素数。
+因此，让序列编号从零开始，元素的序数（下标）等于它前面的元素个数。
 
 ## 言论
 
