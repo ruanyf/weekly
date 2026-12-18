@@ -10,6 +10,7 @@
 
 **十二月**
 
+- 第 424 期：[Awesome 仓库不再 awesome](docs/issue-424.md)
 - 第 423 期：[密码学发生了什么事](docs/issue-423.md)
 - 第 422 期：[Anthropic 员工怎么看待 AI](docs/issue-422.md)
 
