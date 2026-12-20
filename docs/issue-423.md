@@ -250,7 +250,7 @@ OpenRouter 是世界最大的 AI 路由站，它披露了今年的统计数据�
 
 9、[SQLiteAnything](https://github.com/topcss/SQLiteAnything)
 
-这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
+这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Redis、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（[@topcss](https://github.com/ruanyf/weekly/issues/14378) 投稿）
 
 10、[Noda](https://github.com/woodti/noda)（诺达画板）
 
