@@ -356,7 +356,7 @@ IntelliJ IDEA 插件，基于 Git 日志提供可视化分析，并可以使用 
 
 ![](https://cdn.beekka.com/blogimg/asset/202510/bg2025101301.webp)
 
-基于 Vue 的桌面 AI 客户端，支持各类主流 AI 模型。（[@zerob13](http://github.com/ruanyf/weekly/issues/7888) 投稿）
+基于 Vue 的桌面 AI 客户端，支持各类主流 AI 模型。（[@zerob13](https://github.com/ruanyf/weekly/issues/7888) 投稿）
 
 3、[Summary Expressive](https://github.com/kid1412621/SummaryExpressive)
 
