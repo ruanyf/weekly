@@ -252,7 +252,7 @@ Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯�
 
 1、[极简地球史](https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/)
 
-90亿年前，宇宙诞生。
+约138亿年前，宇宙诞生。
 
 46亿年前，一团气体和尘埃云坍缩成太阳，剧烈地向外释放能量。坍缩后，其余残留的物质碎片相互碰撞并聚集，最终形成了太阳系的各个行星，包括我们所在的地球。
 
