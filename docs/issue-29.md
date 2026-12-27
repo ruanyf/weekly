@@ -307,7 +307,7 @@ Youtube上有一个 CrashCourse 系列课程，介绍各个学科的比较基础
 
 Sol LeWitt 是一个美国画家，但是他根本不作画，而是用语言描述自己的画，让别人画出来。
 
-现在，有人做了一个 [JS 库](http://github.com/wholepixel/solving-sol)，专门用来根据他的描述，生成画作。
+现在，有人做了一个 [JS 库](https://github.com/wholepixel/solving-sol)，专门用来根据他的描述，生成画作。
 
 比如，第17号作品（1969）。
 
